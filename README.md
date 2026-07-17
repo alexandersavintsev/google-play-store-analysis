@@ -76,6 +76,7 @@ google-play-store-analysis/
 │   └── table.csv            # результат задания №11 (сводная таблица)
 ├── requirements.txt
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
@@ -110,3 +111,9 @@ jupyter notebook mini_project.ipynb
 ## 📚 Контекст
 
 Проект выполнен в рамках курса **Karpov Courses** (урок №5 «Pandas»). Ноутбук содержит не только решения, но и подробные теоретические заметки по каждому методу (`.shape`, `pd.concat`, `drop_duplicates`, `rename`, `value_counts`, `pivot_table` и др.) — как конспект для быстрого повторения.
+
+---
+
+## 📄 Лицензия
+
+Проект распространяется под лицензией **MIT** — см. файл [LICENSE](LICENSE). Код можно свободно использовать, копировать и изменять при сохранении указания авторства.
