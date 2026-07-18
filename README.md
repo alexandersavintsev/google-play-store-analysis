@@ -64,6 +64,32 @@
 
 ---
 
+## 🏗 Архитектура (пайплайн данных)
+
+```mermaid
+flowchart LR
+    subgraph SRC["Источник"]
+        CSV[("playstore.csv<br/>~10 000 приложений")]
+    end
+    subgraph NB["mini_project.ipynb · pandas"]
+        direction TB
+        L["Загрузка + EDA<br/>shape · nunique · пропуски"]
+        C["Очистка<br/>дедупликация · нормализация колонок"]
+        F["Фильтры и срезы<br/>concat · приведение типов"]
+        P["Сводная таблица<br/>pivot_table"]
+        L --> C --> F --> P
+    end
+    subgraph OUT["Результаты"]
+        R[("result.csv")]
+        T[("table.csv")]
+    end
+    CSV --> L
+    F --> R
+    P --> T
+```
+
+---
+
 ## 🗂 Структура репозитория
 
 ```
