@@ -67,6 +67,7 @@
 ## 🏗 Архитектура (пайплайн данных)
 
 ```mermaid
+%%{init: {'flowchart': {'htmlLabels': false}, 'themeVariables': {'fontSize': '13px'}}}%%
 flowchart LR
     subgraph SRC["Источник"]
         CSV[("playstore.csv<br/>~10 000 приложений")]
